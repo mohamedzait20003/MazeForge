@@ -1,0 +1,38 @@
+# Build output
+build/
+out/
+
+# Compiled binaries
+*.exe
+*.dll
+*.a
+*.lib
+*.o
+*.obj
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+!CMakeLists.txt
+compile_commands.json
+
+# Qt generated (AUTOMOC/AUTORCC)
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.qmlc
+*_autogen/
+
+# IDE
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.user
+*.suo
+*.sdf
+
+# OS
+.DS_Store
+Thumbs.db
