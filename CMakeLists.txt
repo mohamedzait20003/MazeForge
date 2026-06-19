@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(ZMaze LANGUAGES CXX)
+project(MazeForge LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -39,11 +39,11 @@ set(MOC_HEADERS
     include/algorithms/kruskalsalgorithm.h
 )
 
-qt_add_executable(ZMaze ${SOURCES} ${MOC_HEADERS})
+qt_add_executable(MazeForge ${SOURCES} ${MOC_HEADERS})
 
-target_include_directories(ZMaze PRIVATE include)
+target_include_directories(MazeForge PRIVATE include)
 
-target_link_libraries(ZMaze PRIVATE Qt6::Widgets)
+target_link_libraries(MazeForge PRIVATE Qt6::Widgets)
 
 # ---- Tests ----
 set(TEST_SOURCES
@@ -68,9 +68,9 @@ set(TEST_MOC_HEADERS
     include/algorithms/kruskalsalgorithm.h
 )
 
-qt_add_executable(ZMaze_tests ${TEST_SOURCES} ${TEST_MOC_HEADERS})
-target_include_directories(ZMaze_tests PRIVATE include)
-target_link_libraries(ZMaze_tests PRIVATE Qt6::Test Qt6::Widgets)
+qt_add_executable(MazeForge_tests ${TEST_SOURCES} ${TEST_MOC_HEADERS})
+target_include_directories(MazeForge_tests PRIVATE include)
+target_link_libraries(MazeForge_tests PRIVATE Qt6::Test Qt6::Widgets)
 
 enable_testing()
-add_test(NAME MazeTests COMMAND ZMaze_tests)
+add_test(NAME MazeTests COMMAND MazeForge_tests)

@@ -11,7 +11,7 @@
 #include "gui/mazewidget.h"
 
 MainWindow::MainWindow(QWidget* parent) : QMainWindow(parent) {
-    setWindowTitle("ZMaze");
+    setWindowTitle("MazeForge");
     resize(900, 650);
 
     auto* panel = new QWidget;

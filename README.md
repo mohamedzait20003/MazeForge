@@ -1,4 +1,4 @@
-# ZMaze
+# MazeForge
 
 A maze generation and solving visualizer built with C++20 and Qt6.
 
@@ -71,14 +71,14 @@ C:\msys64\mingw64\bin\ninja.exe -C build
 
 ```powershell
 $env:PATH = "C:\msys64\mingw64\bin;$env:PATH"
-.\build\ZMaze.exe
+.\build\MazeForge.exe
 ```
 
 ## Tests
 
 ```powershell
 $env:PATH = "C:\msys64\mingw64\bin;$env:PATH"
-.\build\ZMaze_tests.exe
+.\build\MazeForge_tests.exe
 ```
 
 Tests cover:
@@ -89,7 +89,7 @@ Tests cover:
 ## Project structure
 
 ```
-ZMaze/
+MazeForge/
 ├── include/
 │   ├── gui/            cell.h  grid.h  mainwindow.h  mazewidget.h
 │   ├── algorithms/     recursivedfs.h  prismalgorithm.h  kruskalsalgorithm.h
